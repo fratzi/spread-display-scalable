@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Spread Display for Scalable Capital",
+  "version": "1.5.3",
+  "description": "Unabhängige Erweiterung für die Spread-Anzeige in Euro und Prozent mit einstellbarer Warnschwelle.",
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://de.scalable.capital/broker",
+        "https://de.scalable.capital/broker?*",
+        "https://de.scalable.capital/broker/*"
+      ],
+      "js": [
+        "project.js",
+        "content.js"
+      ],
+      "css": [
+        "style.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Spread Monitor",
+    "default_popup": "popup.html"
+  }
+}

@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><title>Spread Monitor</title><link rel="stylesheet" href="popup.css"><script defer src="project.js"></script><script defer src="popup.js"></script></head>
+<body><main>
+<header><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 16l6-6 4 3 8-9M5 18v3m5-7v7m5-5v5m5-11v11"/></svg></span><div><h1>Spread Monitor</h1><p id="version"></p></div></header>
+<section aria-label="Status"><dl><div><dt>Erweiterungsstatus</dt><dd id="status">Suche Kurse …</dd></div><div><dt>Spread-Warnschwelle</dt><dd id="limit">–</dd></div><div><dt>Datenübertragung</dt><dd>Keine</dd></div></dl></section>
+<section><h2>Stückzahlrechner</h2><label for="quantity">Stückzahl <input id="quantity" aria-describedby="hint" type="text" inputmode="numeric" placeholder="Stück" autocomplete="off"></label>
+<dl id="results" hidden><div><dt>Kaufpreis gesamt</dt><dd id="cost">–</dd></div><div><dt>Spread gesamt</dt><dd id="spread">–</dd></div></dl>
+<p id="hint">Berechnung mit den sichtbaren Kursen, ohne Gebühren.</p></section>
+<footer><span id="source"></span> · <button id="privacy" aria-expanded="false" aria-controls="privacy-info">Datenschutz</button> · <span id="imprint"></span></footer>
+<p id="privacy-info" hidden>Die Erweiterung verarbeitet die angezeigten Kurse lokal. Nur die Warnschwelle wird im Browser gespeichert.</p>
+</main></body></html>
