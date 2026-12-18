@@ -32,3 +32,5 @@ Gib eine Stückzahl ein. Darunter siehst du den gesamten Spread und den Kaufprei
 2. In Edge `edge://extensions/` oder in Chrome `chrome://extensions/` öffnen und den **Entwicklermodus** einschalten.
 3. **Entpackte Erweiterung laden** wählen und den Ordner auswählen, in dem die `manifest.json` liegt.
 4. Eine Wertpapierseite bei Scalable Capital öffnen. Falls sie schon offen ist, lade sie neu.
+
+Keine Finanzberatung. Nutzung auf eigene Gefahr. Keine Gewähr für die Richtigkeit der Berechnungen.
