@@ -43,8 +43,6 @@ function showLimit(value) {
 
 byId('version').textContent = 'Version ' + chrome.runtime.getManifest().version;
 byId('source').append(spreadProjectLink('Quellcode', spreadProject.githubUrl));
-const imprint = spreadProjectLink('Impressum', spreadProject.imprintUrl);
-if (imprint.href) byId('imprint').append(' · ', imprint);
 byId('privacy').addEventListener('click', () => {
   const info = byId('privacy-info');
   info.hidden = !info.hidden;
