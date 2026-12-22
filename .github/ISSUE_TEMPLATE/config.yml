@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Sicherheitslücke vertraulich melden
+    url: https://github.com/fratzi/spread-display-scalable/blob/main/SECURITY.md
+    about: Bitte keine Sicherheitsdetails in öffentlichen Issues teilen.

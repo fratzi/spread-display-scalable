@@ -1,0 +1,30 @@
+name: Hilfe erhalten
+description: Fragen zur Installation, Aktualisierung oder Bedienung stellen.
+title: "[Hilfe] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Dieses Issue ist öffentlich.** Verwende Beispieldaten. Entferne Namen, Kontonummern, Depotwerte und Zugangsdaten aus Screenshots und Texten.
+        Sicherheitslücken bitte [vertraulich melden](https://github.com/fratzi/spread-display-scalable/blob/main/SECURITY.md).
+  - type: markdown
+    attributes:
+      value: |
+        Schau zuerst in die [Anleitung](https://github.com/fratzi/spread-display-scalable/blob/main/README.md#installation).
+        Für vertrauliche Anfragen hier nur um einen Kontaktweg bitten und alle weiteren Felder leer lassen.
+  - type: textarea
+    id: question
+    attributes:
+      label: Wobei brauchst du Hilfe?
+      description: Beschreibe kurz, an welchem Schritt du festhängst.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser und Erweiterungsversion, falls bekannt
+  - type: textarea
+    id: tried
+    attributes:
+      label: Was hast du bisher versucht?

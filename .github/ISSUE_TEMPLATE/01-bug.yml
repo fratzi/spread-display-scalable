@@ -1,0 +1,55 @@
+name: Fehler melden
+description: Ein Problem mit der Anzeige, der Warnung oder dem Rechner melden.
+title: "[Fehler] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Dieses Issue ist öffentlich.** Verwende Beispieldaten. Entferne Namen, Kontonummern, Depotwerte und Zugangsdaten aus Screenshots und Texten.
+        Sicherheitslücken bitte [vertraulich melden](https://github.com/fratzi/spread-display-scalable/blob/main/SECURITY.md).
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser
+      options:
+        - Google Chrome
+        - Microsoft Edge
+        - Anderer Browser
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Browser- und Erweiterungsversion
+      description: Die Version der Erweiterung steht im Popup.
+      placeholder: "z. B. Chrome 143, Spread Display 1.5.4"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Betroffener Bereich
+      options:
+        - Erkennung der Kurse
+        - Anzeige oder Warnschwelle
+        - Stückzahlrechner
+        - Popup
+        - Installation oder Aktualisierung
+        - Sonstiges
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Wie lässt sich der Fehler reproduzieren?
+      description: Beschreibe die Schritte ohne persönliche Links oder echte Depotinformationen.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Was hast du erwartet und was ist passiert?
+      placeholder: "Beispiel mit fiktiven Kursen und der eingestellten Warnschwelle"
+    validations:
+      required: true

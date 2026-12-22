@@ -1,0 +1,23 @@
+name: Funktion vorschlagen
+description: Eine Verbesserung für Spread Display anregen.
+title: "[Vorschlag] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Dieses Issue ist öffentlich.** Verwende Beispieldaten. Entferne Namen, Kontonummern, Depotwerte und Zugangsdaten aus Screenshots und Texten.
+        Sicherheitslücken bitte [vertraulich melden](https://github.com/fratzi/spread-display-scalable/blob/main/SECURITY.md).
+  - type: textarea
+    id: problem
+    attributes:
+      label: Wobei würde dir die Änderung helfen?
+      description: Beschreibe eine typische Situation mit fiktiven Werten.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Wie sollte die Erweiterung sich verhalten?
+    validations:
+      required: true
