@@ -1,6 +1,6 @@
 const spreadProject = {
   coffeeUrl: 'https://ko-fi.com/fratzi',
-  githubUrl: 'https://github.com/fratzi/spread-display',
+  githubUrl: 'https://github.com/fratzi/spread-display-scalable',
   imprintUrl: ''
 };
 
