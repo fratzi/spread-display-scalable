@@ -3,7 +3,6 @@
 **Wie viel macht der Spread bei deiner geplanten Order aus?** Die kostenlose Erweiterung für Chrome und Edge zeigt dir unter **Kaufen** und **Verkaufen** den Abstand zwischen beiden Kursen in Euro und Prozent. Gib eine Stückzahl ein, um den Gesamtspread und den Kaufpreis ohne Gebühren zu sehen.
 
 [![Aktuelle Version](https://img.shields.io/github/v/release/fratzi/spread-display-scalable?style=flat-square&label=Version)](https://github.com/fratzi/spread-display-scalable/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/fratzi/spread-display-scalable/total?style=flat-square&label=Downloads)](https://github.com/fratzi/spread-display-scalable/releases)
 [![Lizenz](https://img.shields.io/github/license/fratzi/spread-display-scalable?style=flat-square&label=Lizenz)](LICENSE)
 ![Manifest V3](https://img.shields.io/badge/Manifest-V3-8250DF?style=flat-square)
 
